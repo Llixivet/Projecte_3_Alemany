@@ -1,0 +1,40 @@
+:root {
+  --verd: #81aa56;
+  --marro: #ffd9b5;
+  --verdDetalls: #91c45a;
+  --letras: #382f2a;
+  --letrasH: #685043;
+}
+
+body {
+  background-color: var(--marro);
+  color: var(--letras);
+}
+
+footer {
+  background-color: var(--verd);
+  color: var(--letras);
+  text-align: center;
+  width: 100%;
+}
+
+header {
+  background-color: var(--verd);
+  color: var(--letras);
+  text-align: center;
+  width: 100%;
+  font-size: 20px;
+}
+
+.nav {
+  background-color: var(--verdDetalls);
+  color: var(--letras);
+  text-align: center;
+  width: 100%;
+  text-decoration-color: #382f2a;
+}
+
+.nav :hover, .nav :active {
+  color: var(--letrasH);
+}
+/*# sourceMappingURL=Projecte3.3a01df49.css.map */
